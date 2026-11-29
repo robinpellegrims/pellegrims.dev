@@ -6,6 +6,8 @@ export default [
     ignores: [
       '**/node_modules/**',
       '**/.next/**',
+      '**/.cloudflare/**',
+      '**/.vinext/**',
       '**/dist/**',
       '**/coverage/**',
       '**/tsconfig.tsbuildinfo',

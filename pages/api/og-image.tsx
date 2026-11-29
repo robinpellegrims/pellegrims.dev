@@ -1,5 +1,5 @@
 import OGImage from '../../components/og-image';
-import { ImageResponse } from '@vercel/og';
+import { ImageResponse } from 'next/og';
 import { NextRequest } from 'next/server';
 import { oGImageHeight, oGImageWidth } from '../../constants';
 

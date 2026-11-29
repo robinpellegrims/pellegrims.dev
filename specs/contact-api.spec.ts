@@ -1,5 +1,5 @@
 import contact, { ContactApiRequestBody } from '../pages/api/contact';
-import { sendEmailViaSmtp } from '../utils/cloudflare';
+import { sendEmailViaSmtp } from '../utils/email';
 
 class MockResponse {
   status: number;
@@ -27,11 +27,9 @@ class MockNextRequest {
 jest.mock('next/server', () => ({
   NextRequest: MockNextRequest,
 }));
-import { getCloudflareEnv } from '../utils/cloudflare';
 
-jest.mock('../utils/cloudflare', () => ({
+jest.mock('../utils/email', () => ({
   sendEmailViaSmtp: jest.fn(),
-  getCloudflareEnv: () => process.env,
 }));
 
 const sendEmailViaSmtpMock = sendEmailViaSmtp as jest.Mock;

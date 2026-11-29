@@ -49,3 +49,5 @@ Thumbs.db
 /public/rss/
 
 *.local.md
+.vinext/
+.cloudflare/

@@ -14,6 +14,8 @@ const customJestConfig: Config = {
   moduleNameMapper: {
     '^@/(.*)$': '<rootDir>/',
     '^react-markdown$': '<rootDir>/test-mocks/react-markdown.tsx',
+    '^react-syntax-highlighter/dist/esm/prism-async$':
+      'react-syntax-highlighter/dist/cjs/prism-async',
   },
   testEnvironment: 'jsdom',
   testMatch: [

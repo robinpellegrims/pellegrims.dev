@@ -25,7 +25,7 @@
         "name": "next"
       }
     ],
-    "types": ["jest", "node"],
+    "types": ["jest", "node", "@cloudflare/workers-types"],
     "paths": {
       "@/*": ["./*"]
     }
