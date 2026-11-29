@@ -1,6 +1,6 @@
 const nextConfig = {
   trailingSlash: true,
-  serverExternalPackages: ['cloudflare:sockets', 'three', '@react-three/fiber'],
+  serverExternalPackages: ['three', '@react-three/fiber'],
 };
 
-module.exports = nextConfig;
+export default nextConfig;

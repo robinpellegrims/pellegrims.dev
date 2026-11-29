@@ -1,6 +1,6 @@
 import type { NextRequest } from 'next/server';
 import { contactFieldNames } from '@/components/ui/organisms/contact-form/contact-form.constants';
-import { sendEmailViaSmtp, getCloudflareEnv } from '@/utils/cloudflare';
+import { sendEmailViaSmtp } from '@/utils/email';
 
 export const runtime = 'edge';
 
@@ -37,7 +37,7 @@ export default async function contact(req: NextRequest) {
     );
   }
 
-  const env = getCloudflareEnv();
+  const env = process.env;
 
   if (
     !env.SMTP_PORT ||

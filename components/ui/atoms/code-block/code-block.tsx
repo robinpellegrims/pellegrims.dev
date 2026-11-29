@@ -1,4 +1,4 @@
-import SyntaxHighlighter from 'react-syntax-highlighter/dist/cjs/prism-async';
+import SyntaxHighlighter from 'react-syntax-highlighter/dist/esm/prism-async';
 import { darcula } from 'react-syntax-highlighter/dist/cjs/styles/prism';
 import type { ExtraProps } from 'react-markdown';
 import type { HTMLAttributes } from 'react';

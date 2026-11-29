@@ -3,7 +3,6 @@ import {
   fetchAllRaindropBookmarks,
   formatBookmarkForDisplay,
 } from '@/utils/raindrop';
-import { getCloudflareEnv } from '@/utils/cloudflare';
 
 export const runtime = 'edge';
 
@@ -13,9 +12,7 @@ export default async function bookmarks(req: NextRequest) {
   }
 
   try {
-    const env = getCloudflareEnv();
-    const token =
-      env?.RAINDROP_ACCESS_TOKEN || process.env.RAINDROP_ACCESS_TOKEN;
+    const token = process.env.RAINDROP_ACCESS_TOKEN;
     const allBookmarks = await fetchAllRaindropBookmarks(token);
     const formattedBookmarks = allBookmarks.map(formatBookmarkForDisplay);
 
