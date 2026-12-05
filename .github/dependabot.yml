@@ -11,8 +11,6 @@ updates:
     open-pull-requests-limit: 5
     assignees:
       - 'robinpellegrims'
-    reviewers:
-      - 'robinpellegrims'
     cooldown:
       default-days: 5
       semver-major-days: 30
