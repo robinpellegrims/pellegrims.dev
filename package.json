@@ -22,12 +22,12 @@
   "dependencies": {
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
-    "@vinext/cloudflare": "^1.5.0",
+    "@vinext/cloudflare": "^1.5.1",
     "feed": "^6.0.0",
     "gray-matter": "^4.0.3",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "next-seo": "^7.3.0",
-    "nodemailer": "^10.6.2",
+    "nodemailer": "^10.6.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-markdown": "^10.1.0",
@@ -41,7 +41,7 @@
     "three": "^0.187.0",
     "tslib": "^2.9.1",
     "unist-util-visit": "^5.2.0",
-    "vinext": "^1.4.7"
+    "vinext": "^1.4.8"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "2.0.1",
