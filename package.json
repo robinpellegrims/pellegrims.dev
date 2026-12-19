@@ -25,9 +25,9 @@
     "@vinext/cloudflare": "^1.5.1",
     "feed": "^6.0.0",
     "gray-matter": "^4.0.3",
-    "next": "16.5.0",
+    "next": "16.5.2",
     "next-seo": "^7.3.0",
-    "nodemailer": "^10.6.6",
+    "nodemailer": "^10.6.7",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-markdown": "^10.1.0",
@@ -41,7 +41,7 @@
     "three": "^0.187.0",
     "tslib": "^2.9.1",
     "unist-util-visit": "^5.2.0",
-    "vinext": "^1.4.8"
+    "vinext": "^1.4.9"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "2.0.1",
